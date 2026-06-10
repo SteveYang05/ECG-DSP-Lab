@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 运行产物（本地生成，不入库）
+outputs/figures/*
+outputs/results/*
+outputs/reports/*
+!outputs/figures/.gitkeep
+!outputs/results/.gitkeep
+!outputs/reports/.gitkeep
+
+# 数据集体积大，请自行下载
+data/

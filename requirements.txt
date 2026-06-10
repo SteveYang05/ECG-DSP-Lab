@@ -1,0 +1,10 @@
+# 请在 Conda 环境 DSP 中安装，推荐: conda env create -f environment.yml
+# 若使用 pip: conda activate DSP && pip install -r requirements.txt
+
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+wfdb>=4.1.0
+streamlit>=1.28.0
+python-docx>=1.1.0

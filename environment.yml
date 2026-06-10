@@ -1,0 +1,19 @@
+# Conda 环境：DSP（数字信号处理课程）
+# 创建: conda env create -f environment.yml
+# 更新: conda env update -f environment.yml --prune
+# 激活: conda activate DSP
+
+name: DSP
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - pandas>=2.0
+  - pip
+  - pip:
+      - wfdb>=4.1.0
+      - streamlit>=1.28.0
